@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Inventory Tracking</title>
+</head>
+<body>
+    <h1>Products Store</h1>
+    <div id="container" style="display: flex;">
+        <div id="form" style="padding-right: 5rem; display: inline;">
+            <label>Product Name:</label>
+            <input type="text" name="productName" id="productName">
+
+            <br><label>Category:</label>
+            <input type="text" name="Category" id="Category">
+
+            <br><label>stockCount:</label>
+            <select name="stockCount" id="stockCount">   
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>  
+                <option value="5">5</option>  
+            </select>
+
+            <br><label>locationCode:</label>
+            <input type="text" name="locationCode" id="locationCode">
+            <br><button id="add">Add Product</button>
+        </div>
+    <div>
+
+    <table id="content">
+    <thead>
+        <tr>
+            <th>Product Name</th>
+            <th>category</th>
+            <th>stockCount</th>
+            <th>locationCode</th>
+            <th>lastUpdated</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody">
+
+    </tbody>
+    </table>
+
+    <script src="index.js"></script>
+</body>
+</html>
